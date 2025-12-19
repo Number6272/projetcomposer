@@ -1,0 +1,84 @@
+{% extends 'base.html.twig' %}
+
+{% block title %}Accueil - Mon Site Symfony{% endblock %}
+
+{% block body %}
+    <div class="jumbotron bg-light p-5 rounded">
+        <h1 class="display-4">Bienvenue sur Mon Site Symfony !</h1>
+        <p class="lead">Un site complet avec authentification et gestion de produits</p>
+        <hr class="my-4">
+        <p>Découvrez toutes les fonctionnalités : inscription, connexion, gestion de profil et CRUD de produits.</p>
+        <div class="mt-4">
+            {% if not app.user %}
+                <a class="btn btn-primary btn-lg me-2" href="{{ path('app_register') }}" role="button">
+                    <i class="bi bi-person-plus"></i> S'inscrire
+                </a>
+                <a class="btn btn-outline-primary btn-lg" href="{{ path('app_login') }}" role="button">
+                    <i class="bi bi-box-arrow-in-right"></i> Se connecter
+                </a>
+            {% else %}
+                <a class="btn btn-primary btn-lg me-2" href="{{ path('app_product_index') }}" role="button">
+                    <i class="bi bi-box-seam"></i> Voir les produits
+                </a>
+                <a class="btn btn-outline-primary btn-lg" href="{{ path('app_profile') }}" role="button">
+                    <i class="bi bi-person"></i> Mon profil
+                </a>
+            {% endif %}
+        </div>
+    </div>
+
+    <div class="row mt-5">
+        <div class="col-md-4 mb-4">
+            <div class="card h-100">
+                <div class="card-body text-center">
+                    <i class="bi bi-shield-check text-primary" style="font-size: 3rem;"></i>
+                    <h5 class="card-title mt-3">Authentification sécurisée</h5>
+                    <p class="card-text">Système complet d'authentification avec inscription, connexion, déconnexion et récupération de mot de passe.</p>
+                </div>
+            </div>
+        </div>
+        <div class="col-md-4 mb-4">
+            <div class="card h-100">
+                <div class="card-body text-center">
+                    <i class="bi bi-person-circle text-success" style="font-size: 3rem;"></i>
+                    <h5 class="card-title mt-3">Gestion de profil</h5>
+                    <p class="card-text">Consultez, modifiez et supprimez votre profil utilisateur en toute simplicité.</p>
+                </div>
+            </div>
+        </div>
+        <div class="col-md-4 mb-4">
+            <div class="card h-100">
+                <div class="card-body text-center">
+                    <i class="bi bi-box-seam text-warning" style="font-size: 3rem;"></i>
+                    <h5 class="card-title mt-3">CRUD Produits</h5>
+                    <p class="card-text">Créez, lisez, modifiez et supprimez des produits avec notre système de gestion complet.</p>
+                </div>
+            </div>
+        </div>
+    </div>
+
+    <div class="row mt-4">
+        <div class="col-md-6 mb-4">
+            <div class="card">
+                <div class="card-body">
+                    <h5 class="card-title"><i class="bi bi-envelope"></i> Nous contacter</h5>
+                    <p class="card-text">Une question ? Une suggestion ? N'hésitez pas à nous contacter via notre formulaire.</p>
+                    <a href="{{ path('app_contact') }}" class="btn btn-primary">
+                        <i class="bi bi-arrow-right"></i> Accéder au formulaire
+                    </a>
+                </div>
+            </div>
+        </div>
+        <div class="col-md-6 mb-4">
+            <div class="card">
+                <div class="card-body">
+                    <h5 class="card-title"><i class="bi bi-info-circle"></i> En savoir plus</h5>
+                    <p class="card-text">Découvrez qui nous sommes et consultez nos mentions légales.</p>
+                    <a href="{{ path('app_legal_about') }}" class="btn btn-outline-primary">
+                        <i class="bi bi-arrow-right"></i> À propos
+                    </a>
+                </div>
+            </div>
+        </div>
+    </div>
+{% endblock %}

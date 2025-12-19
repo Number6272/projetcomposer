@@ -1,0 +1,54 @@
+{% extends 'base.html.twig' %}
+
+{% block title %}Nouveau produit{% endblock %}
+
+{% block body %}
+    <div class="row justify-content-center">
+        <div class="col-md-8">
+            <div class="card shadow">
+                <div class="card-header bg-success text-white">
+                    <h4 class="mb-0"><i class="bi bi-plus-circle"></i> Ajouter un nouveau produit</h4>
+                </div>
+                <div class="card-body">
+                    {{ form_start(productForm) }}
+                        <div class="mb-3">
+                            {{ form_row(productForm.name) }}
+                        </div>
+
+                        <div class="mb-3">
+                            {{ form_row(productForm.description) }}
+                        </div>
+
+                        <div class="row">
+                            <div class="col-md-6">
+                                <div class="mb-3">
+                                    {{ form_row(productForm.price) }}
+                                </div>
+                            </div>
+                            <div class="col-md-6">
+                                <div class="mb-3">
+                                    {{ form_row(productForm.stock) }}
+                                </div>
+                            </div>
+                        </div>
+
+                        <div class="mb-3">
+                            {{ form_row(productForm.category) }}
+                        </div>
+
+                        <hr>
+
+                        <div class="d-flex justify-content-between">
+                            <a href="{{ path('app_product_index') }}" class="btn btn-secondary">
+                                <i class="bi bi-arrow-left"></i> Annuler
+                            </a>
+                            <button type="submit" class="btn btn-success">
+                                <i class="bi bi-check-circle"></i> Créer le produit
+                            </button>
+                        </div>
+                    {{ form_end(productForm) }}
+                </div>
+            </div>
+        </div>
+    </div>
+{% endblock %}

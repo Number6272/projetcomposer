@@ -1,0 +1,66 @@
+{% extends 'base.html.twig' %}
+
+{% block title %}Contactez-nous{% endblock %}
+
+{% block body %}
+    <div class="row justify-content-center">
+        <div class="col-md-8">
+            <div class="card shadow">
+                <div class="card-header bg-info text-white">
+                    <h4 class="mb-0"><i class="bi bi-envelope"></i> Contactez-nous</h4>
+                </div>
+                <div class="card-body">
+                    <p>Vous avez une question ou une suggestion ? N'hésitez pas à nous contacter en remplissant le formulaire ci-dessous. Nous vous répondrons dans les plus brefs délais.</p>
+
+                    {{ form_start(contactForm) }}
+                        <div class="mb-3">
+                            {{ form_row(contactForm.name) }}
+                        </div>
+
+                        <div class="mb-3">
+                            {{ form_row(contactForm.email) }}
+                        </div>
+
+                        <div class="mb-3">
+                            {{ form_row(contactForm.subject) }}
+                        </div>
+
+                        <div class="mb-3">
+                            {{ form_row(contactForm.message) }}
+                        </div>
+
+                        <div class="d-grid gap-2">
+                            <button type="submit" class="btn btn-info text-white">
+                                <i class="bi bi-send"></i> Envoyer le message
+                            </button>
+                        </div>
+                    {{ form_end(contactForm) }}
+                </div>
+            </div>
+
+            <div class="card shadow mt-4">
+                <div class="card-body">
+                    <h5><i class="bi bi-info-circle"></i> Autres moyens de nous contacter</h5>
+                    <hr>
+                    <div class="row">
+                        <div class="col-md-4 text-center mb-3">
+                            <i class="bi bi-telephone text-primary" style="font-size: 2rem;"></i>
+                            <p class="mt-2 mb-0"><strong>Téléphone</strong></p>
+                            <p class="text-muted">01 23 45 67 89</p>
+                        </div>
+                        <div class="col-md-4 text-center mb-3">
+                            <i class="bi bi-envelope text-primary" style="font-size: 2rem;"></i>
+                            <p class="mt-2 mb-0"><strong>Email</strong></p>
+                            <p class="text-muted">contact@monsite.fr</p>
+                        </div>
+                        <div class="col-md-4 text-center mb-3">
+                            <i class="bi bi-geo-alt text-primary" style="font-size: 2rem;"></i>
+                            <p class="mt-2 mb-0"><strong>Adresse</strong></p>
+                            <p class="text-muted">123 Rue de la Paix<br>75001 Paris</p>
+                        </div>
+                    </div>
+                </div>
+            </div>
+        </div>
+    </div>
+{% endblock %}

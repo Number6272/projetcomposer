@@ -1,0 +1,62 @@
+{% extends 'base.html.twig' %}
+
+{% block title %}Politique de confidentialité{% endblock %}
+
+{% block body %}
+    <div class="card shadow">
+        <div class="card-header bg-warning">
+            <h3 class="mb-0"><i class="bi bi-shield-lock"></i> Politique de confidentialité</h3>
+        </div>
+        <div class="card-body">
+            <p class="lead">Dernière mise à jour : {{ 'now'|date('d/m/Y') }}</p>
+
+            <h4 class="mt-4">1. Introduction</h4>
+            <p>Lorem ipsum dolor sit amet, consectetur adipiscing elit. Sed do eiusmod tempor incididunt ut labore et dolore magna aliqua. Ut enim ad minim veniam, quis nostrud exercitation ullamco laboris nisi ut aliquip ex ea commodo consequat.</p>
+
+            <h4 class="mt-4">2. Données collectées</h4>
+            <p>Duis aute irure dolor in reprehenderit in voluptate velit esse cillum dolore eu fugiat nulla pariatur. Excepteur sint occaecat cupidatat non proident, sunt in culpa qui officia deserunt mollit anim id est laborum.</p>
+            <ul>
+                <li>Informations d'identification (nom, prénom, email)</li>
+                <li>Données de navigation</li>
+                <li>Informations de connexion</li>
+                <li>Historique des commandes</li>
+            </ul>
+
+            <h4 class="mt-4">3. Utilisation des données</h4>
+            <p>Sed ut perspiciatis unde omnis iste natus error sit voluptatem accusantium doloremque laudantium, totam rem aperiam, eaque ipsa quae ab illo inventore veritatis et quasi architecto beatae vitae dicta sunt explicabo.</p>
+
+            <h4 class="mt-4">4. Protection des données</h4>
+            <p>Nemo enim ipsam voluptatem quia voluptas sit aspernatur aut odit aut fugit, sed quia consequuntur magni dolores eos qui ratione voluptatem sequi nesciunt. Neque porro quisquam est, qui dolorem ipsum quia dolor sit amet.</p>
+
+            <h4 class="mt-4">5. Cookies</h4>
+            <p>Sed quia non numquam eius modi tempora incidunt ut labore et dolore magnam aliquam quaerat voluptatem. Ut enim ad minima veniam, quis nostrum exercitationem ullam corporis suscipit laboriosam, nisi ut aliquid ex ea commodi consequatur?</p>
+
+            <h4 class="mt-4">6. Partage des données</h4>
+            <p>Quis autem vel eum iure reprehenderit qui in ea voluptate velit esse quam nihil molestiae consequatur, vel illum qui dolorem eum fugiat quo voluptas nulla pariatur? At vero eos et accusamus et iusto odio dignissimos.</p>
+
+            <h4 class="mt-4">7. Vos droits</h4>
+            <p>Conformément au RGPD, vous disposez des droits suivants :</p>
+            <ul>
+                <li>Droit d'accès à vos données personnelles</li>
+                <li>Droit de rectification</li>
+                <li>Droit à l'effacement</li>
+                <li>Droit à la limitation du traitement</li>
+                <li>Droit à la portabilité des données</li>
+                <li>Droit d'opposition</li>
+            </ul>
+
+            <h4 class="mt-4">8. Conservation des données</h4>
+            <p>Et harum quidem rerum facilis est et expedita distinctio. Nam libero tempore, cum soluta nobis est eligendi optio cumque nihil impedit quo minus id quod maxime placeat facere possimus, omnis voluptas assumenda est.</p>
+
+            <h4 class="mt-4">9. Modifications de la politique</h4>
+            <p>Temporibus autem quibusdam et aut officiis debitis aut rerum necessitatibus saepe eveniet ut et voluptates repudiandae sint et molestiae non recusandae. Itaque earum rerum hic tenetur a sapiente delectus.</p>
+
+            <h4 class="mt-4">10. Contact</h4>
+            <p>Pour toute question concernant cette politique de confidentialité ou pour exercer vos droits, vous pouvez nous contacter via notre <a href="{{ path('app_contact') }}">formulaire de contact</a>.</p>
+
+            <div class="alert alert-warning mt-4">
+                <i class="bi bi-shield-check"></i> Nous prenons la protection de vos données très au sérieux et nous nous engageons à respecter toutes les réglementations en vigueur, notamment le RGPD.
+            </div>
+        </div>
+    </div>
+{% endblock %}
